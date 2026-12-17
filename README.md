@@ -2,7 +2,7 @@
 
 Kartapp for toppturer på ski i Romsdal. Rutene er beregnet ut fra høydedata og bratthet i stedet for å være tegnet for hånd, og appen samler skredvarsel, vær og nøkkeltall for hver tur.
 
-![De beregnede rutene tegnet i 3D over terrengmodell og flyfoto av Romsdal](docs/terreng-3d.jpg)
+![De beregnede rutene tegnet i 3D over terrengmodell og flyfoto av Romsdal](docs/hero.jpg)
 
 *Rutene fra appen tegnet over terreng og flyfoto, farget etter nivå. Terreng og flyfoto: Geodata / Geocache.*
 
