@@ -2,6 +2,10 @@
 
 Kartapp for toppturer på ski i Romsdal. Rutene er beregnet ut fra høydedata og bratthet i stedet for å være tegnet for hånd, og appen samler skredvarsel, vær og nøkkeltall for hver tur.
 
+![De 34 rutene tegnet på flyfoto av Romsdal](docs/oversikt.jpg)
+
+*Alle rutene fra appen, farget etter nivå. Flyfoto: Geodata / Geocache.*
+
 **Ny 3D-app (Night Summit):** https://nicolaykopaas.github.io/randonee-ruteplanlegger/app/
 **Experience Builder-appen:** https://experience.arcgis.com/experience/6556e9d6567a4642b438cd32fdf19e4c
 **Forhold i Romsdal (live skredvarsel + vær på toppene):** https://nicolaykopaas.github.io/randonee-ruteplanlegger/forhold.html
